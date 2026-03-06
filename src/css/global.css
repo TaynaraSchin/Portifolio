@@ -1,0 +1,74 @@
+@font-face {
+  font-family: 'Brolink';
+  src: url('../brolink.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #323232;
+}
+
+h2, h3, p{
+    margin: 0;
+    padding: 0;
+    font-family: 'TASA Explorer', sans-serif;
+}
+
+/* LOGO original */
+
+.logo-original {
+    position: absolute;
+}
+.logo-original img {
+    width: 15rem;
+    height: auto;
+    display: block;
+}
+
+/* Títulos das páginas */
+
+.label{
+  font-family: 'Brolink', sans-serif;
+}
+
+/* Barra Lateral Direita */
+.sidebar {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 6rem;
+    height: 100%;
+    background-color: #3d3d3d;
+    border-left: 1px solid #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.sidebar ul li a {
+    color: #777;
+    font-size: 2.1rem; 
+    transition: 0.3s;
+    text-decoration: none;
+    display: block;
+}
+
+.sidebar ul li a:hover {
+    transform: scale(1.4);
+}

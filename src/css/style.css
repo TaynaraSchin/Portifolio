@@ -1,0 +1,92 @@
+/* Reset básico e Fontes */
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: #323232;
+    display: flex;
+    overflow: hidden;
+} */
+
+/* Logo NAYTRA */
+.logo {
+    position: absolute;
+    z-index: 10;
+}
+
+.section-box {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-left {
+    bottom: -2rem; 
+    left: 5rem;
+}
+
+.top-right {
+    top: -2rem;
+    right: 7rem;
+}
+
+.arrow-image {
+    width: 40rem;
+    height: auto;
+    display: block;
+}
+
+.arrow-image.projetos {
+    transform: rotate(180deg);
+}
+
+/* Lógica das diagonais (Ajuste de posição para não sumir) */
+/* Faz o link ocupar toda a área da div pai */
+.clickable-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de hover para o conjunto todo (seta + texto) */
+.clickable-area:hover {
+    transform: scale(1.05);
+}
+
+.arrow-image {
+    width: 400px;
+    height: auto;
+    display: block;
+}
+
+/* O rótulo agora é um span dentro do link */
+.label {
+    position: absolute;
+    color: #ffffff;
+    font-family: 'Brolink', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    pointer-events: none; 
+}
+
+.label {
+    transform: rotate(45deg);
+}
+.bottom-left .label {
+    margin-bottom: 5rem; 
+    margin-left: 5rem;
+}
+
+.top-right .label {
+    margin-top: 5rem;
+    margin-right: 5rem;
+}
+
+
+
+

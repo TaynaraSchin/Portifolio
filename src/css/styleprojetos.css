@@ -1,0 +1,138 @@
+main{
+    background-color:#323232;
+}
+.logo-original {
+    position: absolute;
+    bottom: 4rem;
+    left: 4rem;
+}
+
+.header {
+    position: absolute;
+    top: -50px;
+    right: 120px;
+    z-index: 10;
+}
+
+.header img {
+    width: 300px;
+    transform: rotate(180deg); /* Inverte para o topo */
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    padding: 0 10%;
+}
+
+.hero .lista-projetos {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.lista-projetos li{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 40px;
+    pointer-events: none; /* Garante que o clique passe para os links */
+}
+
+.footer .clickable-area {
+    position: relative;
+    bottom: -80px;
+    right: 80px;
+    pointer-events: auto;
+}
+
+.footer .arrow-image {
+    width: 350px;
+}
+
+.footer .label {
+    position: absolute;
+    bottom: 22rem;
+    left: 4rem;
+    align-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: 'Brolink', sans-serif;
+}
+
+.clickable-area{
+    position: absolute;
+    left: 200%;
+}
+.footer div a img{
+    width: 350px;
+    height: auto;
+    display: block;
+    transform: rotate(90deg);
+}
+
+.habilidades ul{
+    display: flex;
+    justify-items: center;
+    gap: 2rem;
+}
+
+/* Esconde a descrição por padrão */
+.descricao-linguagem {
+    display: none; 
+    background-color: #3d3d3d;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 4px solid #e0e0e0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    max-width: 400px;
+}
+
+/* Classe que o JavaScript vai adicionar ao clicar */
+.descricao-linguagem.ativa {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+.habilidades i{
+    color: #fff;
+    font-size: 2.5rem;
+    transition: 0.3s;
+}
+
+/* Animação suave para aparecer */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Ajuste o cursor para o usuário saber que é clicável */
+.habilidades li {
+    cursor: pointer;
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.habilidades i {
+    transition: transform 0.2s;
+}
+
+.habilidades li:hover i {
+    transform: scale(1.1);
+    background-color: #6d006dec; /* O ícone acende no hover */
+}
+
